@@ -8,9 +8,9 @@ Run every command below from the repository root.
 
 ## Complete Manuscript Workflow
 
-The complete analysis workflow used to reproduce the manuscript results and figures is available in the [AURA-TRUST-workflow repository](https://github.com/VinceLNeuro/AURA-TRUST-workflow).
+This repository contains the original Liu and Yost data processing and T-cell atlas mapping workflows.
 
-This repository contains the original Liu and Yost data processing and T-cell mapping workflows.
+The [AURA/TRUST workflow](https://github.com/VinceLNeuro/AURA-TRUST-workflow) provides the broader analysis pipeline for the manuscript, including atlas-based T-cell state characterization, state identifiability, cross-cohort immunotherapy response analysis, predictive validation, and manuscript figure generation.
 
 ## Datasets
 
