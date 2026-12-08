@@ -6,6 +6,12 @@ CD4/CD8 reference atlases.
 
 Run every command below from the repository root.
 
+## Complete Manuscript Workflow
+
+The complete analysis workflow used to reproduce the manuscript results and figures is available in the [AURA-TRUST-workflow repository](https://github.com/VinceLNeuro/AURA-TRUST-workflow).
+
+This repository contains the original Liu and Yost data processing and T-cell mapping workflows.
+
 ## Datasets
 
 - Reference T-cell atlases: <https://singlecell.mdanderson.org/TCM/>
